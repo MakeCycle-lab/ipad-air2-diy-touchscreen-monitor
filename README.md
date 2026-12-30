@@ -68,17 +68,17 @@ Since a bunch of touch adapters use the same GT9110 chip and the same flashing m
 
 The iPad Air 2 screen is 1536 × 2048 in portrait. That EDID is pretty picky — not every device can deal with it, and some low-power hosts just won't show a picture. Here's what I've tried:
 
-| Device | OS | Graphics | Port | a1566 |
-|---|---|---|---|---|
-| Desktop PC A | win11 | rtx2070 | DP | Works fine |
-| Desktop PC B | win11 | gtx1060 | DP | Works fine |
-| Desktop PC C | win10 | gtx1050 | DP | Works fine |
-| Desktop PC C | win10 | hd6850 | DP | Works fine |
-| Desktop PC D | win11 | gtx1660s | DP | Works fine |
-| Skull Canyon | win11 | Iris Pro 580 | Mini DP to DP | Works fine |
-| Skull Canyon | win11 | Iris Pro 580 | USB-C to DP | Works fine |
-| Acer laptop | win11 | Iris Xe(i5‑1240P) | USB-C to DP | Works fine |
-| N3450 motherboard | win10 | Intel HD Graphics 500 | USB-C to DP | Works fine |
-| MacBook Air a2337 |  | Apple M1 GPU | USB-C to DP | Black screen |
+| Device | OS | Graphics | Port | lcd | Touch |
+|---|---|---|---|---|---|
+| Desktop PC A | win11 | rtx2070 | DP | Yes | Yes |
+| Desktop PC B | win11 | gtx1060 | DP | Yes | Yes |
+| Desktop PC C | win10 | gtx1050 | DP | Yes | Yes |
+| Desktop PC C | win10 | hd6850 | DP | Yes | Yes |
+| Desktop PC D | win11 | gtx1660s | DP | Yes | Yes |
+| Skull Canyon | win11 | Iris Pro 580 | Mini DP to DP | Yes | Yes |
+| Skull Canyon | win11 | Iris Pro 580 | USB-C to DP | Yes | Yes |
+| Acer laptop | win11 | Iris Xe(i5‑1240P) | USB-C to DP | Yes | Yes |
+| N3450 motherboard | win10 | Intel HD Graphics 500 | USB-C to DP | Yes | Yes |
+| MacBook Air a2337 |  | Apple M1 GPU | USB-C to DP | No | No |
 
 Want to see how it's built? Click [this link](https://youtu.be/7HXgTWzjPqc?si=Dk4WJJXsLH6AJOpF) for the iPad Air 2 touchscreen monitor video. If you hit a snag, check the comments under the video or ask there.
