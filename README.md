@@ -64,7 +64,7 @@ The GT9110 chip on the touch adapter needs firmware for your specific touchscree
 
 Since a bunch of touch adapters use the same GT9110 chip and the same flashing method, we don't repeat the tool and steps in every device repo.
 
-## iPad Air 2 DP Monitor Compatibility
+## iPad Air 2 Monitor Compatibility
 
 Whether the display works comes down to link negotiation between the source and the iPad panel. iPad screens have unusual resolutions and run in portrait, so the EDID is a bit special — some low-power hosts can't handle it and won't show a picture. The table below shows how different hosts do over DP:
 
