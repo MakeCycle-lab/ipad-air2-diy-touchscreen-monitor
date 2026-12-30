@@ -64,9 +64,7 @@ The GT9110 chip on the touch adapter needs firmware for your specific touchscree
 
 Since a bunch of touch adapters use the same GT9110 chip and the same flashing method, we don't repeat the tool and steps in every device repo.
 
-## Compatibility
-
-The iPad Air 2 screen is 1536 × 2048 in portrait. That EDID is pretty picky — not every device can deal with it, and some low-power hosts just won't show a picture. Here's what I've tried:
+## iPad Air 2 DP Monitor Compatibility
 
 | Device | OS | Graphics | Port | lcd | Touch |
 |---|---|---|---|---|---|
