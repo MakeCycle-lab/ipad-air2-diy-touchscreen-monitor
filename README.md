@@ -66,7 +66,7 @@ Since a bunch of touch adapters use the same GT9110 chip and the same flashing m
 
 ## iPad Air 2 Monitor Compatibility
 
-Whether the display works comes down to link negotiation between the source and the iPad panel. iPad screens have unusual resolutions and run in portrait, so the EDID is a bit special — some low-power hosts can't handle it and won't show a picture.
+Whether the display works comes down to link negotiation between the source and the iPad panel. iPad screens have unusual resolutions and run in portrait, so the EDID is a bit special — some low-power hosts can't handle it and won't show a picture. The tables below show compatibility across different interfaces and hosts.
 
 ### DP
 
