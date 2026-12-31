@@ -55,12 +55,12 @@ Here's the version we have right now:
 
 Controllers that work with touch-adapter-VER260111:
 
-- [touch-controller-ch554-VER251224](https://github.com/MakeCycle-lab/touch-controllers)
+- [touch-controller-ch554](https://github.com/MakeCycle-lab/touch-controller-ch554)
 
 The GT9110 chip on the touch adapter needs firmware for your specific touchscreen. Here's the drill:
 
 1. Find the firmware for your screen's touch adapter. It's under `touch-adapter/VERXXXXXX/firmware/` in the repo for your device — XXXXXX is the version date. For example, if you're using touch-adapter-VER260111, take the .hex file in `touch-adapter/VER260111/firmware/`.
-2. The standalone touch controller that can flash the GT9110 is touch-controller-ch554-VER251224. Head over there to see how to load the firmware from step 1 onto the GT9110 chip on the touch adapter:
+2. The standalone touch controller that can flash the GT9110 is touch-controller-ch554. Head over there to see how to load the firmware from step 1 onto the GT9110 chip on the touch adapter:
 
 Since a bunch of touch adapters use the same GT9110 chip and the same flashing method, we don't repeat the tool and steps in every device repo.
 
