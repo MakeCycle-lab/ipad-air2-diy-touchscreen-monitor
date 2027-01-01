@@ -29,7 +29,7 @@ Everything you need to turn an iPad Air 2 screen into a Retina touchscreen monit
 
 Here's the version we have right now:
 
-- LCD adapter `ver251122` (archived snapshot `LCD-VER251122`) — looks like this:
+- LCD adapter `ver251122` — looks like this:
 
 ![LCD adapter ver251122](lcd-adapter/photos/photo-lcd-ipad-air2-a1566-ver251122-01.JPG)
 
@@ -42,7 +42,7 @@ The silkscreen marks G for HOME button GND and K for HOME button KEYB. Grab a 2-
 Mainboards that work with the LCD adapter `ver251122`:
 
 - dptoipad-lite-VER260108
-- [dptoipad-pro (HW260723-SW260813)](https://github.com/MakeCycle-lab/mainboard-dptoipad-pro)
+- [dptoipad-pro](https://github.com/MakeCycle-lab/mainboard-dptoipad-pro)
 
 No firmware for the LCD adapter — it's all hardware.
 
@@ -50,7 +50,7 @@ No firmware for the LCD adapter — it's all hardware.
 
 Here's the version we have right now:
 
-- Touch adapter `ver260111` (archived snapshot `TOUCH-VER260111`) — looks like this:
+- Touch adapter `ver260111` — looks like this:
 
 ![Touch adapter ver260111](touch-adapter/photos/photo-touch-ipad-air2-a1566-ver260111-01.JPG)
 
@@ -88,4 +88,4 @@ Want to see how it's built? Click [this link](https://youtu.be/7HXgTWzjPqc?si=Dk
 
 ## Versions
 
-Current archived snapshots: `LCD-VER251122` and `TOUCH-VER260111` (historical tags from before the naming switch, each covering the full file set). Future updates use `UPDATE-yyMMdd`. See [changelog](changelog/) for the full update history.
+Current version: `RELEASE-270102`. See [changelog](changelog/) for the full update history.
