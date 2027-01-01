@@ -7,12 +7,13 @@
 Everything you need to turn an iPad Air 2 screen into a Retina touchscreen monitor. Here's how the folders are laid out:
 
 - `photos/` — just photos of the finished monitor.
-- `lcd-adapter/` is the stuff for making the LCD adapter board (version history is tracked with Git tags, e.g. `LCD-VER251122`). Inside you'll find:
+- `changelog/`: update history, newest first.
+- `lcd-adapter/` is the stuff for making the LCD adapter board (current hardware version `ver251122`). Inside you'll find:
   - `bom/` — parts list (Excel)
   - `gerber/` — zipped Gerber files, ready to send off for PCBs
   - `photos/` — real photos of the board
   - `schematic-pdf/` — schematic PDF
-- `touch-adapter/` is the stuff for making the touch adapter board (version history is tracked with Git tags, e.g. `TOUCH-VER260111`). Inside you'll find:
+- `touch-adapter/` is the stuff for making the touch adapter board (current hardware version `ver260111`). Inside you'll find:
   - `bom/` — parts list (Excel)
   - `firmware/` — firmware for the touch chip (HEX file)
   - `gerber/` — zipped Gerber files, ready to send off for PCBs
@@ -28,9 +29,9 @@ Everything you need to turn an iPad Air 2 screen into a Retina touchscreen monit
 
 Here's the version we have right now:
 
-- [LCD-VER251122](lcd-adapter/) — looks like this:
+- LCD adapter `ver251122` (archived snapshot `LCD-VER251122`) — looks like this:
 
-![LCD-VER251122](lcd-adapter/photos/photo-lcd-ipad-air2-a1566-ver251122-01.JPG)
+![LCD adapter ver251122](lcd-adapter/photos/photo-lcd-ipad-air2-a1566-ver251122-01.JPG)
 
 This one takes a 40-pin FPC connector, so you hook it up to the mainboard with a 40-pin, 0.5 mm pitch, same-direction FPC cable.
 
@@ -38,7 +39,7 @@ On the board there's an SY7203 backlight driver plus a 2N7002 + AO3401 switch. T
 
 The silkscreen marks G for HOME button GND and K for HOME button KEYB. Grab a 2-pin cable (or just two wires), solder them to the G and K pads, then plug into the 2-pin socket on the mainboard or solder straight onto the matching pads. Check the compatible mainboards below to see where that socket or those pads are.
 
-Mainboards that work with lcd-adapter-VER251122:
+Mainboards that work with the LCD adapter `ver251122`:
 
 - dptoipad-lite-VER260108
 - [dptoipad-pro (HW260723-SW260813)](https://github.com/MakeCycle-lab/mainboard-dptoipad-pro)
@@ -49,11 +50,11 @@ No firmware for the LCD adapter — it's all hardware.
 
 Here's the version we have right now:
 
-- [TOUCH-VER260111](touch-adapter/) — looks like this:
+- Touch adapter `ver260111` (archived snapshot `TOUCH-VER260111`) — looks like this:
 
-![TOUCH-VER260111](touch-adapter/photos/photo-touch-ipad-air2-a1566-ver260111-01.JPG)
+![Touch adapter ver260111](touch-adapter/photos/photo-touch-ipad-air2-a1566-ver260111-01.JPG)
 
-Controllers that work with touch-adapter-VER260111:
+Controllers that work with the touch adapter `ver260111`:
 
 - [touch-controller-ch554](https://github.com/MakeCycle-lab/touch-controller-ch554)
 
@@ -87,9 +88,4 @@ Want to see how it's built? Click [this link](https://youtu.be/7HXgTWzjPqc?si=Dk
 
 ## Versions
 
-Version history is tracked with Git tags. Each board series has its own tag sequence, so select a tag to download that release's full file set.
-
-| Tag | Changes |
-|---|---|
-| `LCD-VER251122` | First release of the LCD adapter board |
-| `TOUCH-VER260111` | First release of the touch adapter board |
+Current archived snapshots: `LCD-VER251122` and `TOUCH-VER260111` (historical tags from before the naming switch, each covering the full file set). Future updates use `UPDATE-yyMMdd`. See [changelog](changelog/) for the full update history.
