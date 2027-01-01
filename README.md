@@ -7,12 +7,12 @@
 Everything you need to turn an iPad Air 2 screen into a Retina touchscreen monitor. Here's how the folders are laid out:
 
 - `photos/` — just photos of the finished monitor.
-- `lcd-adapter/` is the stuff for making the LCD adapter board. VERXXXXXX is the version date. Inside you'll find:
+- `lcd-adapter/` is the stuff for making the LCD adapter board (version history is tracked with Git tags, e.g. `LCD-VER251122`). Inside you'll find:
   - `bom/` — parts list (Excel)
   - `gerber/` — zipped Gerber files, ready to send off for PCBs
   - `photos/` — real photos of the board
   - `schematic-pdf/` — schematic PDF
-- `touch-adapter/` is the stuff for making the touch adapter board. VERXXXXXX is the version date. Inside you'll find:
+- `touch-adapter/` is the stuff for making the touch adapter board (version history is tracked with Git tags, e.g. `TOUCH-VER260111`). Inside you'll find:
   - `bom/` — parts list (Excel)
   - `firmware/` — firmware for the touch chip (HEX file)
   - `gerber/` — zipped Gerber files, ready to send off for PCBs
@@ -28,9 +28,9 @@ Everything you need to turn an iPad Air 2 screen into a Retina touchscreen monit
 
 Here's the version we have right now:
 
-- [lcd-adapter-VER251122](lcd-adapter/VER251122/) — looks like this:
+- [LCD-VER251122](lcd-adapter/) — looks like this:
 
-![lcd-adapter-VER251122](lcd-adapter/VER251122/photos/photo-lcd-ipad-air2-a1566-ver251122-01.JPG)
+![LCD-VER251122](lcd-adapter/photos/photo-lcd-ipad-air2-a1566-ver251122-01.JPG)
 
 This one takes a 40-pin FPC connector, so you hook it up to the mainboard with a 40-pin, 0.5 mm pitch, same-direction FPC cable.
 
@@ -41,7 +41,7 @@ The silkscreen marks G for HOME button GND and K for HOME button KEYB. Grab a 2-
 Mainboards that work with lcd-adapter-VER251122:
 
 - dptoipad-lite-VER260108
-- [dptoipad-pro-VER260723](https://github.com/MakeCycle-lab/mainboard-dptoipad-pro)
+- [dptoipad-pro (HW260723-SW260813)](https://github.com/MakeCycle-lab/mainboard-dptoipad-pro)
 
 No firmware for the LCD adapter — it's all hardware.
 
@@ -49,9 +49,9 @@ No firmware for the LCD adapter — it's all hardware.
 
 Here's the version we have right now:
 
-- [touch-adapter-VER260111](touch-adapter/VER260111/) — looks like this:
+- [TOUCH-VER260111](touch-adapter/) — looks like this:
 
-![touch-adapter-VER260111](touch-adapter/VER260111/photos/photo-touch-ipad-air2-a1566-ver260111-01.JPG)
+![TOUCH-VER260111](touch-adapter/photos/photo-touch-ipad-air2-a1566-ver260111-01.JPG)
 
 Controllers that work with touch-adapter-VER260111:
 
@@ -59,7 +59,7 @@ Controllers that work with touch-adapter-VER260111:
 
 The GT9110 chip on the touch adapter needs firmware for your specific touchscreen. Here's the drill:
 
-1. Find the firmware for your screen's touch adapter. It's under `touch-adapter/VERXXXXXX/firmware/` in the repo for your device — XXXXXX is the version date. For example, if you're using touch-adapter-VER260111, take the .hex file in `touch-adapter/VER260111/firmware/`.
+1. Find the firmware for your screen's touch adapter. It's under `touch-adapter/firmware/` in the repo for your device. For example, for the iPad Air 2 touch adapter, take the .hex file in `touch-adapter/firmware/`.
 2. The standalone touch controller that can flash the GT9110 is [touch-controller-ch554](https://github.com/MakeCycle-lab/touch-controller-ch554). The firmware flashing section further down in that repository explains how to flash the GT9110 firmware to the touch controller.
 
 Since a bunch of touch adapters use the same GT9110 chip and the same flashing method, we don't repeat the tool and steps in every device repo.
@@ -84,3 +84,12 @@ Whether the display works comes down to link negotiation between the source and 
 | MacBook Air a2337 |  | Apple M1 GPU | USB-C to DP | No | No |
 
 Want to see how it's built? Click [this link](https://youtu.be/7HXgTWzjPqc?si=Dk4WJJXsLH6AJOpF) for the iPad Air 2 touchscreen monitor video. If you hit a snag, check the comments under the video or ask there.
+
+## Versions
+
+Version history is tracked with Git tags. Each board series has its own tag sequence, so select a tag to download that release's full file set.
+
+| Tag | Changes |
+|---|---|
+| `LCD-VER251122` | First release of the LCD adapter board |
+| `TOUCH-VER260111` | First release of the touch adapter board |
